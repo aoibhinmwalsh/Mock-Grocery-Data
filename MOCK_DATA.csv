@@ -1,0 +1,1001 @@
+transaction_id,branch,category,amount,num_items,payment_method,day_of_week
+1,Belfast,Cleaning Products,£172.95,3,cash,Friday
+2,Leeds,Frozen,£113.41,13,card,Saturday
+3,Belfast,Bakery,£127.20,17,card,Thursday
+4,Belfast,Bakery,£4.78,7,cash,Saturday
+5,Sheffield,Fresh,£35.27,19,card,Friday
+6,Sheffield,Fresh,£194.95,15,cash,Sunday
+7,Belfast,Cleaning Products,£74.90,1,cash,Wednesday
+8,Belfast,Bakery,£27.85,13,cash,Monday
+9,Birmingham,Clothing,£83.05,3,card,Thursday
+10,Birmingham,Meat,£193.83,6,cash,Thursday
+11,London,Meat,£47.73,6,card,Tuesday
+12,Belfast,Cleaning Products,£10.69,4,cash,Friday
+13,Liverpool,Cleaning Products,£156.77,10,card,Thursday
+14,Manchester,Bakery,£63.35,5,cash,Saturday
+15,Belfast,Clothing,£134.57,13,card,Saturday
+16,Birmingham,Bakery,£47.75,7,cash,Friday
+17,Sheffield,Clothing,£196.81,4,cash,Sunday
+18,Liverpool,Fresh,£81.86,1,cash,Thursday
+19,Birmingham,Dairy,£156.10,8,cash,Sunday
+20,Leeds,Fresh,£120.71,8,card,Sunday
+21,Sheffield,Fresh,£11.29,1,cash,Monday
+22,Birmingham,Fresh,£163.70,4,cash,Saturday
+23,Belfast,Frozen,£36.68,17,cash,Monday
+24,London,Dairy,£80.16,10,card,Friday
+25,Preston,Clothing,£60.96,1,card,Monday
+26,Leeds,Dairy,£159.05,15,card,Friday
+27,Sheffield,Meat,£102.53,9,cash,Wednesday
+28,London,Meat,£34.44,3,cash,Friday
+29,London,Meat,£39.38,3,card,Sunday
+30,Preston,Dairy,£135.25,16,card,Sunday
+31,Manchester,Dairy,£189.56,5,cash,Tuesday
+32,Belfast,Cleaning Products,£25.01,3,card,Thursday
+33,Belfast,Dairy,£98.10,15,card,Tuesday
+34,Birmingham,Fresh,£190.31,16,cash,Saturday
+35,London,Clothing,£137.10,18,card,Thursday
+36,Leeds,Cleaning Products,£183.52,14,card,Thursday
+37,Birmingham,Frozen,£138.38,16,cash,Monday
+38,Preston,Fresh,£130.18,6,cash,Friday
+39,Leeds,Fresh,£14.85,2,cash,Sunday
+40,Birmingham,Meat,£59.00,10,card,Saturday
+41,London,Frozen,£78.06,3,card,Monday
+42,Belfast,Frozen,£65.40,6,cash,Monday
+43,Belfast,Meat,£38.12,18,card,Friday
+44,London,Cleaning Products,£128.58,20,cash,Tuesday
+45,Leeds,Clothing,£45.93,2,card,Monday
+46,Manchester,Cleaning Products,£162.33,15,cash,Wednesday
+47,Leeds,Fresh,£37.42,10,cash,Thursday
+48,Birmingham,Clothing,£164.89,19,card,Monday
+49,London,Clothing,£177.89,18,card,Thursday
+50,Sheffield,Clothing,£61.58,3,cash,Monday
+51,Leeds,Bakery,£50.17,6,cash,Wednesday
+52,Preston,Cleaning Products,£198.59,1,card,Sunday
+53,London,Clothing,£89.03,13,cash,Sunday
+54,Manchester,Clothing,£19.33,2,card,Sunday
+55,Sheffield,Cleaning Products,£25.26,5,card,Tuesday
+56,Leeds,Dairy,£135.21,8,cash,Friday
+57,Leeds,Fresh,£182.89,14,card,Tuesday
+58,Manchester,Cleaning Products,£164.44,19,cash,Sunday
+59,Liverpool,Meat,£182.30,5,card,Saturday
+60,London,Meat,£138.16,3,cash,Monday
+61,Belfast,Frozen,£1.64,12,card,Friday
+62,Leeds,Fresh,£63.09,11,cash,Wednesday
+63,Belfast,Bakery,£152.37,8,card,Friday
+64,Leeds,Dairy,£134.58,10,cash,Monday
+65,Birmingham,Clothing,£118.53,19,cash,Tuesday
+66,Sheffield,Dairy,£107.71,20,card,Saturday
+67,Leeds,Bakery,£26.07,8,card,Tuesday
+68,Sheffield,Dairy,£84.92,4,cash,Tuesday
+69,Sheffield,Cleaning Products,£12.55,12,cash,Monday
+70,London,Fresh,£139.63,19,cash,Thursday
+71,Birmingham,Fresh,£33.65,18,card,Wednesday
+72,Leeds,Fresh,£49.78,3,card,Saturday
+73,Leeds,Clothing,£31.27,16,cash,Wednesday
+74,London,Fresh,£37.35,6,cash,Thursday
+75,Manchester,Fresh,£122.33,16,card,Saturday
+76,Birmingham,Clothing,£40.13,15,cash,Saturday
+77,Leeds,Fresh,£172.92,1,card,Wednesday
+78,Leeds,Clothing,£52.72,17,cash,Monday
+79,Birmingham,Dairy,£23.95,6,card,Saturday
+80,Preston,Dairy,£167.03,9,card,Saturday
+81,Birmingham,Cleaning Products,£151.48,1,cash,Sunday
+82,Sheffield,Dairy,£48.76,8,cash,Wednesday
+83,Sheffield,Clothing,£39.35,18,card,Sunday
+84,Sheffield,Cleaning Products,£159.79,9,cash,Saturday
+85,London,Fresh,£116.43,5,card,Wednesday
+86,Manchester,Bakery,£80.47,13,card,Saturday
+87,Birmingham,Dairy,£13.90,8,card,Saturday
+88,Manchester,Cleaning Products,£114.19,16,cash,Wednesday
+89,Preston,Bakery,£77.13,14,cash,Thursday
+90,Leeds,Cleaning Products,£47.09,8,card,Thursday
+91,Liverpool,Cleaning Products,£86.76,17,cash,Sunday
+92,Liverpool,Meat,£178.87,4,cash,Tuesday
+93,Belfast,Cleaning Products,£26.13,2,cash,Sunday
+94,Liverpool,Dairy,£174.01,9,cash,Friday
+95,London,Meat,£19.07,20,cash,Tuesday
+96,Belfast,Bakery,£57.89,7,card,Sunday
+97,Liverpool,Frozen,£77.22,2,cash,Wednesday
+98,Preston,Dairy,£118.34,3,cash,Sunday
+99,London,Bakery,£158.97,16,cash,Tuesday
+100,Sheffield,Bakery,£187.39,17,card,Thursday
+101,Preston,Bakery,£133.93,3,cash,Sunday
+102,Sheffield,Clothing,£79.98,12,cash,Friday
+103,Manchester,Bakery,£82.99,19,card,Thursday
+104,Sheffield,Meat,£53.61,12,cash,Saturday
+105,Birmingham,Dairy,£4.69,2,cash,Saturday
+106,Sheffield,Cleaning Products,£187.52,8,card,Wednesday
+107,Birmingham,Cleaning Products,£171.92,5,card,Tuesday
+108,Sheffield,Frozen,£149.81,4,card,Friday
+109,Belfast,Dairy,£58.92,12,cash,Tuesday
+110,Belfast,Frozen,£164.43,14,card,Tuesday
+111,Leeds,Bakery,£131.25,20,cash,Friday
+112,Manchester,Bakery,£142.23,8,cash,Thursday
+113,London,Meat,£65.20,5,card,Saturday
+114,Liverpool,Dairy,£38.84,16,cash,Wednesday
+115,Preston,Fresh,£189.24,16,card,Friday
+116,London,Bakery,£22.71,11,cash,Saturday
+117,Sheffield,Frozen,£162.83,15,cash,Thursday
+118,Manchester,Clothing,£52.61,8,cash,Tuesday
+119,Sheffield,Fresh,£136.73,9,cash,Monday
+120,Belfast,Frozen,£76.94,16,cash,Monday
+121,Belfast,Dairy,£63.27,10,cash,Tuesday
+122,London,Dairy,£87.74,20,card,Tuesday
+123,Leeds,Cleaning Products,£172.13,2,card,Wednesday
+124,Belfast,Cleaning Products,£83.56,7,cash,Thursday
+125,Liverpool,Bakery,£162.62,19,cash,Monday
+126,Manchester,Meat,£194.91,16,cash,Monday
+127,Preston,Fresh,£149.34,7,card,Friday
+128,Liverpool,Bakery,£108.40,5,cash,Friday
+129,Preston,Frozen,£63.59,18,card,Saturday
+130,London,Cleaning Products,£52.32,9,card,Tuesday
+131,Belfast,Fresh,£107.19,12,card,Friday
+132,Belfast,Meat,£115.52,4,card,Thursday
+133,Liverpool,Cleaning Products,£79.43,13,card,Sunday
+134,Liverpool,Dairy,£52.74,20,card,Tuesday
+135,Belfast,Bakery,£153.44,20,cash,Wednesday
+136,Sheffield,Cleaning Products,£188.65,14,cash,Wednesday
+137,Preston,Meat,£60.55,4,cash,Friday
+138,London,Clothing,£162.78,14,cash,Sunday
+139,Birmingham,Clothing,£63.28,19,card,Wednesday
+140,Birmingham,Fresh,£164.58,5,card,Thursday
+141,Manchester,Meat,£81.63,3,cash,Sunday
+142,London,Frozen,£126.75,5,card,Monday
+143,London,Meat,£54.13,16,cash,Wednesday
+144,Manchester,Meat,£149.52,8,card,Thursday
+145,Birmingham,Fresh,£175.67,11,card,Sunday
+146,Leeds,Cleaning Products,£67.40,14,card,Friday
+147,Leeds,Meat,£102.71,9,card,Wednesday
+148,Sheffield,Fresh,£60.03,13,card,Monday
+149,Belfast,Meat,£119.27,6,card,Saturday
+150,Sheffield,Frozen,£34.75,14,cash,Thursday
+151,Preston,Dairy,£174.17,4,cash,Wednesday
+152,Birmingham,Frozen,£117.54,1,cash,Wednesday
+153,Birmingham,Cleaning Products,£64.80,18,card,Wednesday
+154,London,Meat,£188.93,9,card,Thursday
+155,Birmingham,Meat,£149.48,16,cash,Tuesday
+156,Liverpool,Fresh,£168.56,4,card,Saturday
+157,Liverpool,Clothing,£123.58,12,card,Monday
+158,Liverpool,Cleaning Products,£72.87,19,cash,Sunday
+159,Birmingham,Frozen,£24.47,2,cash,Monday
+160,Preston,Bakery,£13.97,15,card,Tuesday
+161,London,Bakery,£175.45,19,card,Monday
+162,Leeds,Cleaning Products,£197.01,14,cash,Monday
+163,Belfast,Clothing,£180.39,8,cash,Saturday
+164,Leeds,Fresh,£185.94,3,cash,Monday
+165,London,Clothing,£190.33,6,card,Thursday
+166,Manchester,Cleaning Products,£13.70,13,card,Tuesday
+167,Birmingham,Cleaning Products,£145.00,8,card,Sunday
+168,Sheffield,Clothing,£24.58,5,card,Friday
+169,Birmingham,Cleaning Products,£140.88,11,card,Saturday
+170,Birmingham,Clothing,£81.31,10,card,Thursday
+171,Manchester,Dairy,£197.85,18,cash,Tuesday
+172,Leeds,Cleaning Products,£170.15,10,cash,Monday
+173,London,Fresh,£15.34,11,cash,Tuesday
+174,London,Clothing,£139.86,7,cash,Saturday
+175,Birmingham,Dairy,£79.48,3,cash,Thursday
+176,Leeds,Dairy,£17.88,11,card,Tuesday
+177,Birmingham,Clothing,£90.79,14,card,Thursday
+178,Manchester,Cleaning Products,£182.18,17,cash,Monday
+179,Manchester,Dairy,£30.80,13,cash,Tuesday
+180,London,Dairy,£151.30,20,card,Friday
+181,Manchester,Bakery,£86.08,5,card,Monday
+182,Leeds,Meat,£63.75,18,cash,Wednesday
+183,Leeds,Cleaning Products,£102.29,16,card,Friday
+184,Belfast,Fresh,£199.13,8,cash,Thursday
+185,London,Dairy,£73.81,1,card,Thursday
+186,Liverpool,Clothing,£21.32,3,cash,Monday
+187,Preston,Frozen,£129.75,6,card,Thursday
+188,Leeds,Bakery,£194.62,13,cash,Saturday
+189,Sheffield,Meat,£14.56,7,cash,Friday
+190,London,Frozen,£128.07,20,cash,Thursday
+191,Preston,Dairy,£70.51,4,card,Thursday
+192,Birmingham,Bakery,£199.07,8,card,Monday
+193,Manchester,Clothing,£114.31,7,card,Thursday
+194,London,Clothing,£185.21,18,card,Thursday
+195,Leeds,Dairy,£149.02,9,cash,Saturday
+196,London,Cleaning Products,£2.14,8,card,Tuesday
+197,Liverpool,Frozen,£140.99,5,cash,Thursday
+198,London,Cleaning Products,£77.97,20,card,Monday
+199,London,Meat,£182.83,11,cash,Monday
+200,Belfast,Fresh,£13.22,1,card,Wednesday
+201,Leeds,Clothing,£84.59,11,cash,Sunday
+202,Sheffield,Cleaning Products,£138.64,13,card,Sunday
+203,Preston,Bakery,£0.85,11,card,Friday
+204,Birmingham,Dairy,£75.73,17,cash,Thursday
+205,Manchester,Fresh,£7.32,6,cash,Tuesday
+206,Sheffield,Clothing,£43.90,15,card,Saturday
+207,Leeds,Cleaning Products,£21.19,3,card,Saturday
+208,Sheffield,Clothing,£23.38,16,cash,Tuesday
+209,Leeds,Clothing,£43.44,16,cash,Friday
+210,Belfast,Clothing,£131.18,15,cash,Wednesday
+211,Belfast,Cleaning Products,£149.53,12,cash,Sunday
+212,Belfast,Cleaning Products,£19.77,13,card,Wednesday
+213,Liverpool,Meat,£50.61,20,card,Friday
+214,Liverpool,Fresh,£112.81,15,card,Tuesday
+215,Belfast,Dairy,£54.52,10,cash,Saturday
+216,London,Bakery,£177.41,15,cash,Sunday
+217,Sheffield,Bakery,£14.56,9,cash,Thursday
+218,Leeds,Bakery,£170.35,15,cash,Wednesday
+219,Leeds,Meat,£82.63,8,cash,Thursday
+220,London,Clothing,£104.22,3,cash,Saturday
+221,Preston,Clothing,£184.91,14,cash,Sunday
+222,Birmingham,Frozen,£83.22,18,card,Friday
+223,Leeds,Meat,£156.10,19,card,Monday
+224,Liverpool,Cleaning Products,£41.36,19,cash,Saturday
+225,Belfast,Cleaning Products,£47.95,17,card,Tuesday
+226,London,Cleaning Products,£44.22,13,cash,Monday
+227,Leeds,Frozen,£96.53,16,card,Saturday
+228,Birmingham,Clothing,£161.20,4,card,Thursday
+229,London,Bakery,£35.08,20,card,Tuesday
+230,Manchester,Bakery,£43.87,18,card,Sunday
+231,Manchester,Meat,£64.65,17,cash,Monday
+232,Liverpool,Frozen,£1.10,6,card,Wednesday
+233,Preston,Bakery,£171.80,9,cash,Thursday
+234,Birmingham,Fresh,£123.95,18,cash,Monday
+235,Preston,Meat,£12.81,3,cash,Sunday
+236,London,Bakery,£2.12,10,cash,Saturday
+237,Liverpool,Dairy,£74.30,16,card,Sunday
+238,Preston,Bakery,£69.12,10,card,Wednesday
+239,Leeds,Bakery,£109.89,20,card,Wednesday
+240,Birmingham,Meat,£56.36,17,card,Saturday
+241,Sheffield,Clothing,£18.72,20,cash,Tuesday
+242,Liverpool,Frozen,£103.46,18,card,Wednesday
+243,Liverpool,Frozen,£140.09,17,cash,Sunday
+244,Birmingham,Bakery,£45.55,14,card,Wednesday
+245,Sheffield,Bakery,£68.06,9,cash,Friday
+246,London,Meat,£93.93,20,card,Monday
+247,Liverpool,Bakery,£56.78,19,cash,Thursday
+248,Preston,Clothing,£34.39,1,card,Thursday
+249,Manchester,Clothing,£164.76,19,cash,Friday
+250,Birmingham,Frozen,£91.84,5,cash,Friday
+251,Birmingham,Clothing,£63.64,20,card,Monday
+252,Birmingham,Dairy,£161.74,12,cash,Wednesday
+253,Leeds,Meat,£111.27,12,card,Monday
+254,Manchester,Dairy,£53.50,2,card,Wednesday
+255,Liverpool,Fresh,£113.85,8,cash,Saturday
+256,London,Fresh,£99.78,2,card,Friday
+257,Leeds,Fresh,£149.07,18,card,Monday
+258,Liverpool,Fresh,£102.05,1,card,Thursday
+259,Manchester,Fresh,£149.26,17,cash,Monday
+260,London,Fresh,£86.75,8,cash,Thursday
+261,Liverpool,Frozen,£129.32,12,cash,Friday
+262,Preston,Dairy,£25.40,11,card,Friday
+263,Manchester,Frozen,£158.08,14,cash,Tuesday
+264,Manchester,Frozen,£181.79,4,card,Saturday
+265,Leeds,Clothing,£18.07,13,cash,Tuesday
+266,Sheffield,Frozen,£164.37,7,cash,Sunday
+267,London,Dairy,£147.86,1,card,Saturday
+268,London,Frozen,£162.40,14,card,Friday
+269,Birmingham,Frozen,£190.83,11,cash,Wednesday
+270,Manchester,Cleaning Products,£73.09,2,cash,Wednesday
+271,Leeds,Fresh,£153.15,6,cash,Thursday
+272,Sheffield,Frozen,£197.64,5,card,Tuesday
+273,Leeds,Cleaning Products,£104.59,7,cash,Tuesday
+274,London,Meat,£134.49,3,card,Tuesday
+275,Manchester,Meat,£2.09,17,cash,Friday
+276,Leeds,Clothing,£73.65,14,cash,Sunday
+277,London,Cleaning Products,£94.22,6,card,Friday
+278,Leeds,Clothing,£168.16,12,cash,Thursday
+279,Liverpool,Fresh,£189.64,3,cash,Thursday
+280,Manchester,Clothing,£61.69,4,card,Friday
+281,London,Dairy,£140.76,2,cash,Monday
+282,Preston,Clothing,£106.06,7,card,Sunday
+283,Sheffield,Meat,£70.37,19,card,Friday
+284,Sheffield,Bakery,£97.09,4,cash,Tuesday
+285,Belfast,Cleaning Products,£90.95,20,cash,Sunday
+286,London,Frozen,£34.80,8,card,Saturday
+287,Liverpool,Fresh,£81.52,9,cash,Tuesday
+288,London,Meat,£11.29,2,cash,Wednesday
+289,Belfast,Cleaning Products,£87.18,1,cash,Monday
+290,Manchester,Fresh,£124.37,9,cash,Thursday
+291,Manchester,Cleaning Products,£186.12,9,card,Monday
+292,Birmingham,Cleaning Products,£45.34,16,card,Sunday
+293,Liverpool,Frozen,£134.05,9,card,Wednesday
+294,Liverpool,Meat,£149.58,2,cash,Saturday
+295,Birmingham,Fresh,£196.49,17,card,Wednesday
+296,Liverpool,Clothing,£171.79,18,card,Tuesday
+297,Manchester,Clothing,£51.42,10,cash,Saturday
+298,Sheffield,Bakery,£166.82,16,cash,Saturday
+299,Belfast,Dairy,£195.88,12,cash,Saturday
+300,Manchester,Clothing,£126.71,12,card,Saturday
+301,Birmingham,Cleaning Products,£172.56,11,card,Saturday
+302,Leeds,Cleaning Products,£171.90,20,cash,Thursday
+303,Preston,Frozen,£141.46,1,cash,Wednesday
+304,Manchester,Frozen,£19.26,9,cash,Wednesday
+305,Belfast,Fresh,£28.22,18,card,Friday
+306,Liverpool,Cleaning Products,£132.06,18,card,Sunday
+307,Birmingham,Bakery,£91.11,14,card,Monday
+308,Birmingham,Dairy,£140.86,1,cash,Sunday
+309,London,Bakery,£105.16,1,cash,Wednesday
+310,Belfast,Frozen,£84.83,17,cash,Monday
+311,Leeds,Bakery,£102.74,3,cash,Tuesday
+312,Leeds,Clothing,£57.97,18,cash,Tuesday
+313,Leeds,Fresh,£121.43,16,cash,Wednesday
+314,Birmingham,Dairy,£192.59,6,cash,Saturday
+315,Leeds,Clothing,£78.85,17,cash,Monday
+316,Leeds,Fresh,£10.87,16,cash,Sunday
+317,Preston,Meat,£50.67,16,card,Saturday
+318,Birmingham,Bakery,£124.63,15,card,Saturday
+319,Sheffield,Dairy,£191.38,9,card,Tuesday
+320,Birmingham,Clothing,£77.53,13,card,Sunday
+321,Birmingham,Fresh,£128.64,8,card,Sunday
+322,London,Meat,£187.36,18,cash,Sunday
+323,Liverpool,Meat,£16.93,5,cash,Saturday
+324,Preston,Fresh,£141.14,1,card,Tuesday
+325,Manchester,Dairy,£55.82,12,cash,Friday
+326,Liverpool,Frozen,£13.49,8,cash,Wednesday
+327,Liverpool,Clothing,£150.49,14,card,Tuesday
+328,Belfast,Dairy,£3.95,10,cash,Tuesday
+329,London,Meat,£33.67,6,cash,Sunday
+330,London,Dairy,£170.85,7,card,Friday
+331,Leeds,Bakery,£51.17,8,card,Wednesday
+332,Preston,Bakery,£190.00,16,cash,Monday
+333,Belfast,Cleaning Products,£28.61,20,cash,Friday
+334,Preston,Clothing,£60.01,10,card,Monday
+335,Leeds,Bakery,£179.57,17,cash,Tuesday
+336,Belfast,Frozen,£112.99,19,cash,Friday
+337,Preston,Frozen,£53.98,19,cash,Tuesday
+338,Liverpool,Fresh,£38.56,4,cash,Sunday
+339,London,Fresh,£98.04,19,cash,Wednesday
+340,Sheffield,Meat,£10.51,13,card,Saturday
+341,Belfast,Fresh,£79.99,6,card,Monday
+342,Belfast,Clothing,£28.28,2,card,Monday
+343,Belfast,Dairy,£171.61,18,card,Monday
+344,Birmingham,Bakery,£28.91,16,card,Wednesday
+345,Manchester,Cleaning Products,£13.94,2,card,Wednesday
+346,Liverpool,Bakery,£21.23,12,cash,Friday
+347,Sheffield,Cleaning Products,£65.39,11,card,Friday
+348,Liverpool,Clothing,£81.18,5,card,Friday
+349,Preston,Dairy,£45.66,12,cash,Sunday
+350,Sheffield,Cleaning Products,£12.79,10,card,Monday
+351,London,Frozen,£29.75,14,cash,Saturday
+352,Sheffield,Cleaning Products,£94.27,15,cash,Saturday
+353,Birmingham,Cleaning Products,£147.57,18,card,Thursday
+354,Liverpool,Meat,£90.28,14,card,Wednesday
+355,Leeds,Frozen,£148.05,18,cash,Sunday
+356,Belfast,Cleaning Products,£78.98,1,card,Wednesday
+357,Preston,Fresh,£177.10,7,cash,Wednesday
+358,Leeds,Bakery,£25.10,17,card,Monday
+359,Manchester,Bakery,£134.75,4,cash,Wednesday
+360,Manchester,Dairy,£25.34,2,cash,Wednesday
+361,Sheffield,Clothing,£164.80,20,cash,Saturday
+362,Leeds,Dairy,£148.21,2,card,Thursday
+363,Birmingham,Clothing,£124.29,10,card,Thursday
+364,Preston,Cleaning Products,£154.08,20,cash,Tuesday
+365,Liverpool,Bakery,£147.88,14,cash,Tuesday
+366,London,Fresh,£11.69,3,card,Saturday
+367,Leeds,Fresh,£169.62,10,card,Friday
+368,Preston,Bakery,£152.70,5,card,Friday
+369,Birmingham,Cleaning Products,£139.19,6,cash,Monday
+370,Manchester,Clothing,£10.82,1,cash,Saturday
+371,Liverpool,Meat,£99.14,12,cash,Tuesday
+372,Birmingham,Clothing,£106.09,19,cash,Thursday
+373,Sheffield,Bakery,£11.91,5,cash,Thursday
+374,Leeds,Clothing,£17.75,5,cash,Sunday
+375,Leeds,Frozen,£54.46,7,card,Monday
+376,London,Meat,£128.02,3,cash,Friday
+377,Sheffield,Dairy,£1.59,12,cash,Saturday
+378,Sheffield,Cleaning Products,£86.29,6,card,Friday
+379,Sheffield,Fresh,£191.52,5,cash,Tuesday
+380,Sheffield,Bakery,£86.51,1,card,Thursday
+381,Sheffield,Dairy,£4.29,10,cash,Thursday
+382,Manchester,Dairy,£109.74,10,card,Sunday
+383,Sheffield,Dairy,£128.04,13,cash,Tuesday
+384,Preston,Frozen,£96.61,7,card,Monday
+385,Belfast,Cleaning Products,£134.96,7,card,Wednesday
+386,Preston,Fresh,£5.94,20,cash,Monday
+387,London,Clothing,£45.93,9,cash,Friday
+388,Belfast,Meat,£194.76,15,card,Tuesday
+389,Sheffield,Bakery,£153.88,9,card,Tuesday
+390,Liverpool,Clothing,£52.91,12,cash,Saturday
+391,Belfast,Cleaning Products,£15.24,10,cash,Tuesday
+392,Birmingham,Meat,£159.39,9,cash,Sunday
+393,Preston,Dairy,£171.86,8,cash,Tuesday
+394,Leeds,Clothing,£181.50,13,card,Thursday
+395,Manchester,Clothing,£49.12,10,card,Sunday
+396,Birmingham,Clothing,£68.74,4,card,Thursday
+397,Belfast,Fresh,£170.22,11,card,Friday
+398,Liverpool,Fresh,£134.80,5,card,Sunday
+399,Birmingham,Frozen,£73.66,1,card,Sunday
+400,Sheffield,Clothing,£15.83,4,cash,Sunday
+401,London,Cleaning Products,£139.11,7,card,Monday
+402,Birmingham,Cleaning Products,£136.48,15,card,Saturday
+403,Liverpool,Dairy,£118.10,16,card,Tuesday
+404,Belfast,Bakery,£111.67,1,cash,Monday
+405,London,Cleaning Products,£103.53,6,cash,Friday
+406,Belfast,Dairy,£76.90,13,cash,Wednesday
+407,Birmingham,Meat,£107.96,13,cash,Monday
+408,Birmingham,Cleaning Products,£142.59,18,cash,Tuesday
+409,Preston,Clothing,£177.15,19,cash,Saturday
+410,Sheffield,Bakery,£71.15,16,cash,Sunday
+411,Leeds,Clothing,£172.97,10,cash,Thursday
+412,London,Cleaning Products,£106.59,1,card,Sunday
+413,Liverpool,Frozen,£70.19,9,card,Friday
+414,Preston,Dairy,£115.60,5,cash,Sunday
+415,Sheffield,Meat,£184.74,7,cash,Monday
+416,Manchester,Meat,£1.03,13,card,Sunday
+417,Sheffield,Clothing,£63.76,2,cash,Sunday
+418,Manchester,Meat,£172.68,8,cash,Monday
+419,Preston,Meat,£87.66,20,cash,Monday
+420,London,Fresh,£10.98,4,card,Thursday
+421,London,Dairy,£176.26,19,cash,Wednesday
+422,London,Fresh,£57.55,11,cash,Monday
+423,Birmingham,Bakery,£175.76,13,card,Saturday
+424,Manchester,Meat,£187.11,11,cash,Tuesday
+425,Preston,Dairy,£83.29,7,card,Friday
+426,Belfast,Frozen,£118.27,12,card,Saturday
+427,Preston,Fresh,£24.74,20,card,Thursday
+428,Birmingham,Cleaning Products,£18.28,20,card,Friday
+429,Preston,Bakery,£126.13,13,card,Thursday
+430,Liverpool,Clothing,£100.31,7,cash,Sunday
+431,Birmingham,Bakery,£0.31,17,card,Tuesday
+432,London,Cleaning Products,£30.22,2,cash,Wednesday
+433,Liverpool,Frozen,£125.74,3,cash,Friday
+434,Birmingham,Frozen,£93.60,8,cash,Monday
+435,Birmingham,Frozen,£19.33,12,cash,Tuesday
+436,Belfast,Frozen,£7.17,5,cash,Saturday
+437,Birmingham,Fresh,£151.19,4,card,Saturday
+438,Preston,Clothing,£25.28,20,cash,Monday
+439,Sheffield,Cleaning Products,£80.91,5,card,Thursday
+440,Liverpool,Bakery,£56.32,11,cash,Thursday
+441,Manchester,Fresh,£87.64,1,cash,Thursday
+442,Birmingham,Bakery,£64.66,11,card,Monday
+443,Belfast,Bakery,£123.78,3,cash,Monday
+444,Leeds,Clothing,£122.46,15,cash,Thursday
+445,Belfast,Cleaning Products,£20.18,10,cash,Saturday
+446,Sheffield,Dairy,£24.10,4,card,Monday
+447,Birmingham,Fresh,£172.01,20,cash,Friday
+448,Leeds,Bakery,£18.15,1,card,Tuesday
+449,Sheffield,Bakery,£99.57,2,cash,Wednesday
+450,Leeds,Frozen,£199.73,2,cash,Sunday
+451,London,Meat,£32.11,10,card,Thursday
+452,Birmingham,Frozen,£190.22,11,card,Saturday
+453,Sheffield,Clothing,£92.19,2,cash,Sunday
+454,Sheffield,Dairy,£55.18,8,cash,Wednesday
+455,Manchester,Fresh,£26.66,19,cash,Friday
+456,Liverpool,Bakery,£193.52,13,card,Sunday
+457,Birmingham,Clothing,£129.58,19,card,Monday
+458,London,Clothing,£187.61,16,cash,Friday
+459,London,Clothing,£134.20,14,card,Sunday
+460,Liverpool,Frozen,£39.17,14,card,Monday
+461,Liverpool,Bakery,£163.15,14,cash,Sunday
+462,Manchester,Clothing,£73.59,12,card,Friday
+463,Sheffield,Cleaning Products,£162.40,5,cash,Sunday
+464,Belfast,Fresh,£4.64,4,card,Thursday
+465,Sheffield,Cleaning Products,£186.88,8,cash,Sunday
+466,Manchester,Frozen,£40.43,5,card,Wednesday
+467,London,Fresh,£64.05,13,card,Monday
+468,Leeds,Cleaning Products,£13.69,1,cash,Monday
+469,Manchester,Dairy,£11.12,11,cash,Monday
+470,Leeds,Frozen,£3.29,15,cash,Saturday
+471,London,Frozen,£85.93,7,card,Wednesday
+472,Liverpool,Bakery,£134.45,7,card,Saturday
+473,Birmingham,Meat,£178.87,18,card,Saturday
+474,Belfast,Fresh,£1.56,12,cash,Monday
+475,Preston,Clothing,£129.68,10,card,Tuesday
+476,Belfast,Frozen,£29.15,10,cash,Monday
+477,Birmingham,Dairy,£10.49,17,card,Thursday
+478,London,Cleaning Products,£92.14,19,cash,Wednesday
+479,Sheffield,Meat,£27.48,18,cash,Thursday
+480,Leeds,Fresh,£149.44,15,cash,Sunday
+481,Birmingham,Dairy,£43.02,16,card,Sunday
+482,Leeds,Frozen,£41.92,10,card,Friday
+483,Preston,Meat,£180.06,13,cash,Saturday
+484,Sheffield,Dairy,£98.50,15,cash,Saturday
+485,Leeds,Meat,£81.55,11,cash,Tuesday
+486,Sheffield,Clothing,£33.17,20,cash,Tuesday
+487,Sheffield,Meat,£47.50,19,card,Saturday
+488,Manchester,Cleaning Products,£163.51,17,card,Friday
+489,Leeds,Clothing,£80.31,15,card,Friday
+490,Sheffield,Fresh,£32.37,15,card,Wednesday
+491,Leeds,Cleaning Products,£60.83,1,cash,Thursday
+492,Liverpool,Bakery,£121.26,11,cash,Friday
+493,Manchester,Fresh,£128.18,15,card,Tuesday
+494,London,Dairy,£117.28,7,card,Friday
+495,Belfast,Meat,£155.85,3,cash,Thursday
+496,Birmingham,Meat,£69.80,8,card,Saturday
+497,Belfast,Fresh,£79.27,1,card,Saturday
+498,Preston,Meat,£140.75,1,card,Sunday
+499,Birmingham,Meat,£37.84,11,card,Tuesday
+500,Leeds,Meat,£80.04,11,card,Sunday
+501,Leeds,Cleaning Products,£2.17,4,cash,Sunday
+502,Belfast,Frozen,£39.64,11,card,Monday
+503,Belfast,Meat,£69.92,20,card,Friday
+504,London,Clothing,£146.93,12,card,Sunday
+505,Belfast,Meat,£22.08,12,cash,Friday
+506,London,Meat,£188.99,17,card,Tuesday
+507,London,Clothing,£23.43,5,cash,Tuesday
+508,Preston,Dairy,£9.28,13,card,Tuesday
+509,Manchester,Clothing,£170.20,13,cash,Friday
+510,Birmingham,Cleaning Products,£12.48,13,cash,Sunday
+511,Liverpool,Bakery,£59.48,17,cash,Saturday
+512,Leeds,Fresh,£177.24,6,cash,Wednesday
+513,Birmingham,Cleaning Products,£199.10,14,cash,Friday
+514,London,Clothing,£43.48,15,card,Thursday
+515,Preston,Cleaning Products,£52.84,13,card,Tuesday
+516,Sheffield,Fresh,£31.66,16,card,Tuesday
+517,Sheffield,Clothing,£83.45,11,card,Tuesday
+518,Preston,Cleaning Products,£44.18,4,card,Monday
+519,Belfast,Meat,£49.37,10,card,Monday
+520,London,Dairy,£113.31,10,cash,Monday
+521,Leeds,Frozen,£175.80,17,cash,Sunday
+522,Liverpool,Meat,£154.37,4,card,Thursday
+523,Liverpool,Bakery,£87.57,14,cash,Thursday
+524,Belfast,Fresh,£105.40,20,card,Sunday
+525,Sheffield,Meat,£180.26,6,card,Friday
+526,Preston,Dairy,£140.97,18,card,Monday
+527,Liverpool,Cleaning Products,£49.03,9,cash,Friday
+528,Sheffield,Meat,£132.54,1,cash,Sunday
+529,Preston,Bakery,£95.89,18,cash,Monday
+530,Manchester,Dairy,£62.62,5,card,Thursday
+531,Leeds,Cleaning Products,£68.63,14,cash,Sunday
+532,Birmingham,Dairy,£103.72,7,cash,Thursday
+533,Sheffield,Frozen,£111.45,11,cash,Friday
+534,Birmingham,Cleaning Products,£143.46,4,card,Wednesday
+535,London,Meat,£168.29,4,card,Sunday
+536,Liverpool,Fresh,£50.95,4,cash,Sunday
+537,Preston,Cleaning Products,£151.04,9,card,Wednesday
+538,Preston,Bakery,£173.03,20,cash,Sunday
+539,Leeds,Cleaning Products,£81.89,11,card,Saturday
+540,Liverpool,Frozen,£133.23,2,cash,Saturday
+541,Belfast,Fresh,£170.95,11,cash,Wednesday
+542,Birmingham,Frozen,£196.21,12,card,Monday
+543,Birmingham,Clothing,£156.13,3,cash,Wednesday
+544,Sheffield,Fresh,£114.09,4,cash,Friday
+545,Birmingham,Bakery,£98.39,14,card,Monday
+546,Liverpool,Frozen,£98.62,7,card,Sunday
+547,Manchester,Fresh,£67.19,2,card,Friday
+548,London,Bakery,£59.59,18,cash,Thursday
+549,Belfast,Clothing,£164.07,3,cash,Friday
+550,Preston,Dairy,£2.87,5,card,Thursday
+551,Liverpool,Fresh,£196.81,15,cash,Thursday
+552,Liverpool,Dairy,£84.89,1,card,Monday
+553,Liverpool,Meat,£59.68,1,card,Saturday
+554,Leeds,Fresh,£80.88,5,card,Monday
+555,London,Dairy,£189.67,2,card,Friday
+556,Liverpool,Bakery,£182.74,11,card,Tuesday
+557,Preston,Frozen,£144.74,3,cash,Friday
+558,Birmingham,Fresh,£48.93,20,cash,Wednesday
+559,Belfast,Cleaning Products,£90.63,18,cash,Wednesday
+560,Liverpool,Cleaning Products,£49.54,1,cash,Monday
+561,Belfast,Bakery,£54.29,1,cash,Friday
+562,Preston,Cleaning Products,£96.12,16,cash,Saturday
+563,Manchester,Meat,£42.71,20,cash,Sunday
+564,Belfast,Cleaning Products,£51.98,8,cash,Friday
+565,Liverpool,Clothing,£60.02,18,card,Saturday
+566,Preston,Frozen,£40.75,13,card,Saturday
+567,Preston,Meat,£82.51,8,card,Sunday
+568,Liverpool,Frozen,£6.03,3,cash,Thursday
+569,London,Bakery,£12.01,10,cash,Wednesday
+570,Belfast,Bakery,£43.51,13,cash,Tuesday
+571,Sheffield,Fresh,£92.89,19,cash,Wednesday
+572,Preston,Clothing,£127.32,10,card,Wednesday
+573,Manchester,Clothing,£152.08,7,card,Monday
+574,Liverpool,Frozen,£100.96,14,card,Friday
+575,London,Clothing,£30.77,6,cash,Wednesday
+576,Birmingham,Clothing,£173.34,10,card,Monday
+577,Leeds,Bakery,£60.87,18,card,Saturday
+578,London,Frozen,£30.50,17,cash,Monday
+579,Manchester,Dairy,£68.72,15,card,Monday
+580,Manchester,Cleaning Products,£80.20,9,card,Thursday
+581,Sheffield,Frozen,£95.06,7,card,Sunday
+582,Preston,Frozen,£143.68,12,cash,Tuesday
+583,Birmingham,Meat,£144.16,4,cash,Thursday
+584,Liverpool,Meat,£56.81,3,cash,Sunday
+585,Sheffield,Frozen,£195.00,6,card,Wednesday
+586,Preston,Meat,£157.01,7,card,Monday
+587,London,Frozen,£4.92,14,card,Tuesday
+588,Liverpool,Meat,£140.04,1,cash,Wednesday
+589,Leeds,Cleaning Products,£140.46,8,cash,Thursday
+590,Leeds,Dairy,£172.60,15,cash,Saturday
+591,Leeds,Cleaning Products,£191.41,16,cash,Monday
+592,Sheffield,Clothing,£76.24,3,cash,Friday
+593,Sheffield,Bakery,£114.59,12,card,Saturday
+594,Manchester,Frozen,£7.57,2,cash,Monday
+595,Manchester,Clothing,£144.77,14,card,Saturday
+596,Belfast,Bakery,£4.46,8,card,Thursday
+597,Leeds,Meat,£191.14,12,card,Wednesday
+598,London,Clothing,£74.32,4,cash,Thursday
+599,Liverpool,Bakery,£138.66,2,card,Saturday
+600,Leeds,Meat,£45.11,12,cash,Tuesday
+601,London,Bakery,£104.93,13,card,Friday
+602,Preston,Fresh,£140.78,7,cash,Wednesday
+603,Sheffield,Meat,£73.11,12,card,Tuesday
+604,Liverpool,Meat,£40.50,4,cash,Wednesday
+605,Leeds,Fresh,£183.08,9,cash,Monday
+606,Liverpool,Clothing,£188.01,13,card,Tuesday
+607,London,Frozen,£60.18,13,cash,Tuesday
+608,Sheffield,Fresh,£46.14,18,cash,Sunday
+609,London,Dairy,£174.46,8,card,Tuesday
+610,Liverpool,Clothing,£37.75,10,cash,Tuesday
+611,London,Dairy,£132.89,19,card,Wednesday
+612,Manchester,Dairy,£149.68,13,card,Sunday
+613,Liverpool,Fresh,£171.62,5,cash,Friday
+614,Belfast,Clothing,£118.41,3,cash,Wednesday
+615,London,Meat,£76.81,5,card,Monday
+616,Belfast,Bakery,£81.01,11,cash,Tuesday
+617,Sheffield,Frozen,£99.11,17,cash,Wednesday
+618,Sheffield,Cleaning Products,£78.18,11,cash,Thursday
+619,Birmingham,Cleaning Products,£70.54,5,cash,Monday
+620,Birmingham,Fresh,£192.70,9,cash,Sunday
+621,Birmingham,Meat,£128.36,11,cash,Saturday
+622,Liverpool,Frozen,£117.65,17,card,Tuesday
+623,Leeds,Meat,£147.12,12,cash,Saturday
+624,London,Dairy,£34.77,1,card,Monday
+625,Preston,Fresh,£61.30,7,card,Tuesday
+626,Leeds,Frozen,£151.37,20,cash,Wednesday
+627,Sheffield,Cleaning Products,£171.29,14,card,Wednesday
+628,Preston,Dairy,£53.42,13,card,Tuesday
+629,Leeds,Cleaning Products,£30.82,12,cash,Monday
+630,Leeds,Dairy,£69.81,1,cash,Friday
+631,Belfast,Bakery,£189.04,11,card,Wednesday
+632,Leeds,Cleaning Products,£166.54,17,cash,Monday
+633,Sheffield,Clothing,£129.14,9,cash,Monday
+634,Birmingham,Dairy,£86.73,9,card,Tuesday
+635,Liverpool,Clothing,£169.55,16,card,Wednesday
+636,Liverpool,Frozen,£57.53,2,cash,Monday
+637,Preston,Bakery,£41.25,8,cash,Monday
+638,Liverpool,Dairy,£196.47,4,card,Thursday
+639,Birmingham,Fresh,£33.92,2,card,Saturday
+640,Leeds,Meat,£170.98,17,cash,Tuesday
+641,Liverpool,Meat,£150.85,6,card,Monday
+642,Preston,Fresh,£6.38,18,cash,Sunday
+643,Leeds,Frozen,£151.46,1,cash,Wednesday
+644,Birmingham,Frozen,£101.81,14,card,Sunday
+645,Manchester,Clothing,£179.82,18,cash,Thursday
+646,London,Dairy,£58.86,8,card,Saturday
+647,Preston,Cleaning Products,£181.36,18,card,Sunday
+648,Preston,Clothing,£183.84,14,card,Thursday
+649,London,Fresh,£173.46,14,card,Monday
+650,London,Cleaning Products,£63.10,14,cash,Monday
+651,Leeds,Dairy,£61.34,16,card,Saturday
+652,Manchester,Cleaning Products,£125.46,5,cash,Monday
+653,Liverpool,Bakery,£115.36,18,card,Thursday
+654,Liverpool,Dairy,£15.51,5,cash,Tuesday
+655,Sheffield,Dairy,£178.76,4,card,Wednesday
+656,London,Dairy,£199.55,8,card,Friday
+657,Liverpool,Dairy,£9.48,12,cash,Wednesday
+658,Leeds,Clothing,£130.72,20,cash,Wednesday
+659,Manchester,Cleaning Products,£118.06,6,cash,Thursday
+660,Leeds,Meat,£112.93,19,card,Tuesday
+661,London,Frozen,£94.40,1,card,Saturday
+662,Manchester,Cleaning Products,£51.82,4,cash,Friday
+663,Belfast,Cleaning Products,£126.62,7,card,Friday
+664,Sheffield,Clothing,£185.95,17,card,Sunday
+665,Manchester,Bakery,£87.40,17,cash,Monday
+666,Leeds,Frozen,£131.68,8,card,Tuesday
+667,London,Fresh,£46.03,1,cash,Tuesday
+668,Manchester,Meat,£140.34,9,cash,Friday
+669,Sheffield,Cleaning Products,£28.63,4,card,Monday
+670,Sheffield,Bakery,£113.80,7,cash,Thursday
+671,Leeds,Bakery,£40.91,9,cash,Monday
+672,London,Cleaning Products,£151.32,13,card,Tuesday
+673,Birmingham,Dairy,£20.53,13,card,Sunday
+674,Liverpool,Dairy,£12.90,13,card,Sunday
+675,Manchester,Fresh,£72.57,18,cash,Monday
+676,London,Dairy,£77.69,4,cash,Sunday
+677,Belfast,Frozen,£44.98,20,card,Monday
+678,Liverpool,Meat,£127.28,6,cash,Monday
+679,Manchester,Dairy,£28.29,1,card,Friday
+680,Liverpool,Meat,£109.14,7,cash,Sunday
+681,Preston,Clothing,£147.14,18,cash,Sunday
+682,Liverpool,Frozen,£178.17,6,cash,Saturday
+683,Liverpool,Fresh,£97.30,15,cash,Tuesday
+684,Belfast,Cleaning Products,£57.79,1,card,Wednesday
+685,London,Frozen,£0.66,16,cash,Monday
+686,Leeds,Frozen,£2.98,8,cash,Friday
+687,Birmingham,Frozen,£75.30,13,card,Sunday
+688,Manchester,Frozen,£47.73,14,cash,Wednesday
+689,London,Frozen,£150.95,14,cash,Monday
+690,London,Bakery,£11.41,6,cash,Friday
+691,Sheffield,Dairy,£195.38,10,card,Monday
+692,Liverpool,Dairy,£153.49,20,cash,Monday
+693,Liverpool,Fresh,£190.09,12,card,Thursday
+694,London,Meat,£1.04,1,cash,Thursday
+695,Sheffield,Fresh,£70.57,8,card,Sunday
+696,Manchester,Fresh,£127.61,1,card,Thursday
+697,Belfast,Clothing,£69.66,7,cash,Saturday
+698,Leeds,Dairy,£11.58,17,card,Friday
+699,Leeds,Meat,£83.31,5,card,Monday
+700,Leeds,Cleaning Products,£70.90,1,card,Saturday
+701,Manchester,Frozen,£74.89,3,card,Saturday
+702,Birmingham,Dairy,£194.74,4,cash,Saturday
+703,Leeds,Cleaning Products,£199.65,18,card,Tuesday
+704,Liverpool,Frozen,£90.64,6,card,Wednesday
+705,Preston,Bakery,£183.58,3,cash,Sunday
+706,Birmingham,Meat,£162.24,12,card,Sunday
+707,Manchester,Clothing,£182.63,8,card,Tuesday
+708,Sheffield,Bakery,£165.37,3,card,Tuesday
+709,Birmingham,Fresh,£126.56,16,cash,Sunday
+710,Preston,Meat,£187.51,2,card,Thursday
+711,Birmingham,Clothing,£128.76,20,cash,Tuesday
+712,Preston,Fresh,£6.86,4,card,Sunday
+713,Liverpool,Cleaning Products,£34.15,18,card,Monday
+714,Belfast,Clothing,£193.05,15,card,Thursday
+715,Leeds,Dairy,£14.08,18,card,Wednesday
+716,Leeds,Fresh,£41.10,12,card,Tuesday
+717,Preston,Meat,£168.73,13,card,Wednesday
+718,Sheffield,Bakery,£91.97,4,cash,Monday
+719,London,Fresh,£118.95,2,card,Thursday
+720,London,Meat,£11.06,1,cash,Friday
+721,Preston,Meat,£5.68,2,cash,Saturday
+722,Belfast,Meat,£6.50,13,card,Sunday
+723,Manchester,Dairy,£8.84,8,card,Wednesday
+724,Birmingham,Fresh,£172.42,8,card,Tuesday
+725,London,Fresh,£67.49,19,cash,Wednesday
+726,London,Bakery,£87.33,16,cash,Friday
+727,Manchester,Fresh,£155.05,19,card,Monday
+728,Birmingham,Meat,£76.76,2,cash,Tuesday
+729,Preston,Bakery,£106.24,13,cash,Friday
+730,London,Clothing,£68.04,1,card,Friday
+731,Belfast,Cleaning Products,£105.72,17,cash,Wednesday
+732,Birmingham,Cleaning Products,£117.80,13,card,Thursday
+733,London,Cleaning Products,£32.54,12,card,Monday
+734,Liverpool,Cleaning Products,£163.02,16,card,Wednesday
+735,Belfast,Bakery,£159.27,4,cash,Sunday
+736,Sheffield,Fresh,£171.46,1,cash,Wednesday
+737,Belfast,Clothing,£44.91,10,card,Tuesday
+738,Liverpool,Meat,£38.70,6,card,Friday
+739,Birmingham,Bakery,£160.70,15,card,Sunday
+740,London,Frozen,£108.15,11,card,Friday
+741,Belfast,Dairy,£0.14,4,cash,Saturday
+742,London,Dairy,£176.78,13,cash,Wednesday
+743,Birmingham,Dairy,£14.30,4,cash,Monday
+744,Manchester,Meat,£35.38,1,card,Monday
+745,Preston,Cleaning Products,£152.62,11,cash,Sunday
+746,London,Dairy,£175.92,3,cash,Monday
+747,Sheffield,Meat,£132.27,18,card,Sunday
+748,Manchester,Meat,£47.15,19,card,Saturday
+749,Leeds,Clothing,£75.10,1,cash,Wednesday
+750,Birmingham,Fresh,£115.93,6,cash,Tuesday
+751,Liverpool,Cleaning Products,£82.10,11,card,Tuesday
+752,Manchester,Dairy,£100.93,7,card,Saturday
+753,London,Cleaning Products,£55.12,17,cash,Thursday
+754,Manchester,Bakery,£192.04,19,card,Friday
+755,Birmingham,Dairy,£83.73,12,card,Friday
+756,Liverpool,Dairy,£105.27,11,card,Thursday
+757,Leeds,Fresh,£143.93,11,card,Friday
+758,Leeds,Bakery,£56.37,6,card,Friday
+759,Liverpool,Dairy,£27.18,16,card,Tuesday
+760,Leeds,Frozen,£117.28,7,cash,Wednesday
+761,Liverpool,Bakery,£140.63,4,cash,Monday
+762,Belfast,Clothing,£159.67,10,card,Sunday
+763,Birmingham,Dairy,£118.07,7,card,Monday
+764,Preston,Dairy,£109.67,15,card,Monday
+765,Manchester,Fresh,£168.98,16,cash,Tuesday
+766,Belfast,Meat,£6.78,1,cash,Friday
+767,Birmingham,Cleaning Products,£111.56,2,cash,Tuesday
+768,Preston,Clothing,£21.88,14,cash,Wednesday
+769,Liverpool,Clothing,£184.28,13,cash,Sunday
+770,London,Bakery,£145.22,19,cash,Wednesday
+771,Manchester,Fresh,£94.36,18,card,Tuesday
+772,Belfast,Frozen,£123.96,4,card,Sunday
+773,Birmingham,Meat,£188.29,16,card,Monday
+774,Liverpool,Clothing,£141.01,1,cash,Thursday
+775,London,Fresh,£125.13,15,card,Thursday
+776,Birmingham,Fresh,£72.96,1,cash,Monday
+777,Manchester,Dairy,£118.03,5,cash,Sunday
+778,Leeds,Bakery,£111.77,20,cash,Tuesday
+779,Manchester,Meat,£114.53,9,card,Friday
+780,Birmingham,Frozen,£57.08,10,card,Thursday
+781,Leeds,Frozen,£68.52,12,card,Tuesday
+782,Leeds,Bakery,£17.45,16,cash,Wednesday
+783,Leeds,Dairy,£42.23,10,card,Tuesday
+784,Leeds,Frozen,£147.01,19,card,Wednesday
+785,Manchester,Meat,£68.04,3,card,Friday
+786,Sheffield,Meat,£51.86,19,cash,Friday
+787,Leeds,Clothing,£13.22,13,cash,Friday
+788,Preston,Bakery,£127.11,7,cash,Thursday
+789,Preston,Meat,£147.46,13,card,Monday
+790,Belfast,Dairy,£54.50,11,card,Tuesday
+791,Belfast,Clothing,£71.31,3,cash,Wednesday
+792,Leeds,Bakery,£139.12,1,cash,Friday
+793,Birmingham,Bakery,£8.76,18,cash,Sunday
+794,Belfast,Meat,£70.26,12,cash,Friday
+795,Leeds,Dairy,£20.39,17,cash,Saturday
+796,Preston,Frozen,£111.02,10,card,Sunday
+797,Manchester,Meat,£19.44,2,card,Sunday
+798,Sheffield,Dairy,£83.67,19,cash,Sunday
+799,Preston,Bakery,£3.78,11,card,Monday
+800,Leeds,Meat,£15.59,6,cash,Friday
+801,Belfast,Fresh,£82.72,7,card,Monday
+802,Manchester,Cleaning Products,£177.91,7,card,Saturday
+803,Sheffield,Dairy,£59.60,8,card,Thursday
+804,London,Meat,£83.05,8,cash,Sunday
+805,Leeds,Meat,£188.50,12,card,Friday
+806,Leeds,Fresh,£121.74,19,cash,Saturday
+807,Preston,Cleaning Products,£57.21,1,cash,Wednesday
+808,London,Fresh,£86.87,11,card,Saturday
+809,Leeds,Cleaning Products,£27.10,19,card,Tuesday
+810,Leeds,Cleaning Products,£5.73,13,card,Tuesday
+811,Manchester,Dairy,£179.22,16,cash,Sunday
+812,Leeds,Dairy,£110.05,16,card,Thursday
+813,Liverpool,Dairy,£109.32,4,card,Thursday
+814,Manchester,Meat,£161.10,3,card,Friday
+815,Preston,Cleaning Products,£146.53,17,card,Sunday
+816,Manchester,Frozen,£98.92,2,card,Friday
+817,Birmingham,Cleaning Products,£110.88,18,cash,Wednesday
+818,Leeds,Frozen,£104.07,13,card,Tuesday
+819,Belfast,Frozen,£70.29,18,card,Sunday
+820,Leeds,Dairy,£190.94,3,cash,Saturday
+821,Liverpool,Cleaning Products,£66.86,13,card,Sunday
+822,London,Meat,£60.75,19,card,Monday
+823,Sheffield,Frozen,£19.79,12,card,Wednesday
+824,Liverpool,Clothing,£151.80,12,cash,Tuesday
+825,Belfast,Cleaning Products,£73.25,9,card,Thursday
+826,London,Meat,£62.39,1,card,Tuesday
+827,Sheffield,Bakery,£69.76,20,card,Tuesday
+828,London,Clothing,£60.63,17,card,Monday
+829,Birmingham,Meat,£88.46,17,card,Wednesday
+830,Belfast,Frozen,£186.47,19,cash,Thursday
+831,Preston,Dairy,£69.28,4,card,Saturday
+832,Sheffield,Cleaning Products,£30.14,11,cash,Thursday
+833,Preston,Bakery,£108.67,13,card,Tuesday
+834,Leeds,Clothing,£86.16,2,cash,Saturday
+835,Liverpool,Bakery,£48.59,19,card,Wednesday
+836,Birmingham,Meat,£120.73,12,cash,Monday
+837,Manchester,Dairy,£190.22,13,cash,Tuesday
+838,Leeds,Fresh,£35.83,18,card,Saturday
+839,London,Bakery,£101.49,8,card,Monday
+840,Belfast,Frozen,£20.43,14,card,Saturday
+841,Liverpool,Frozen,£101.56,11,cash,Saturday
+842,Liverpool,Bakery,£9.53,13,card,Friday
+843,Sheffield,Fresh,£5.65,10,card,Wednesday
+844,Preston,Frozen,£167.70,17,card,Wednesday
+845,Preston,Dairy,£31.76,1,card,Thursday
+846,Leeds,Frozen,£90.11,4,card,Tuesday
+847,Leeds,Cleaning Products,£130.18,1,card,Saturday
+848,Belfast,Bakery,£194.88,6,card,Sunday
+849,Birmingham,Dairy,£93.03,9,cash,Sunday
+850,Manchester,Fresh,£137.83,2,card,Sunday
+851,London,Clothing,£186.87,6,cash,Thursday
+852,London,Frozen,£4.05,4,cash,Sunday
+853,Leeds,Meat,£29.04,19,card,Wednesday
+854,Birmingham,Clothing,£73.14,8,card,Monday
+855,London,Bakery,£27.94,9,card,Saturday
+856,Sheffield,Bakery,£63.63,5,cash,Saturday
+857,Birmingham,Meat,£172.85,6,card,Friday
+858,Liverpool,Cleaning Products,£39.12,3,card,Tuesday
+859,Sheffield,Cleaning Products,£62.28,11,cash,Tuesday
+860,London,Cleaning Products,£19.41,16,cash,Thursday
+861,Leeds,Fresh,£195.97,18,cash,Sunday
+862,Birmingham,Clothing,£164.74,15,cash,Wednesday
+863,Birmingham,Meat,£114.96,14,cash,Thursday
+864,Belfast,Frozen,£53.93,3,card,Sunday
+865,Leeds,Cleaning Products,£103.98,20,cash,Friday
+866,Birmingham,Fresh,£190.51,14,card,Saturday
+867,Manchester,Dairy,£179.62,13,cash,Tuesday
+868,Birmingham,Meat,£73.40,13,cash,Thursday
+869,Birmingham,Clothing,£8.65,2,card,Tuesday
+870,Sheffield,Bakery,£193.18,12,card,Monday
+871,Leeds,Frozen,£132.23,20,cash,Thursday
+872,Liverpool,Clothing,£41.54,1,cash,Friday
+873,London,Meat,£53.79,18,cash,Friday
+874,Liverpool,Cleaning Products,£112.82,5,cash,Sunday
+875,Belfast,Fresh,£161.38,6,cash,Wednesday
+876,Birmingham,Cleaning Products,£114.54,4,cash,Friday
+877,Preston,Meat,£117.24,13,card,Sunday
+878,Sheffield,Dairy,£198.94,18,card,Thursday
+879,Liverpool,Dairy,£86.05,12,card,Sunday
+880,Belfast,Clothing,£16.33,18,cash,Tuesday
+881,Liverpool,Clothing,£10.60,1,card,Wednesday
+882,Preston,Bakery,£83.38,10,cash,Saturday
+883,Manchester,Cleaning Products,£119.73,3,cash,Friday
+884,London,Frozen,£198.87,18,cash,Thursday
+885,London,Bakery,£46.99,16,card,Friday
+886,Manchester,Clothing,£135.01,12,cash,Saturday
+887,Manchester,Clothing,£80.65,11,cash,Tuesday
+888,Leeds,Frozen,£151.91,15,card,Wednesday
+889,Sheffield,Fresh,£49.79,7,cash,Wednesday
+890,Sheffield,Clothing,£199.58,15,card,Monday
+891,Preston,Cleaning Products,£99.60,16,card,Monday
+892,Manchester,Clothing,£47.33,15,card,Sunday
+893,Manchester,Dairy,£112.69,19,cash,Thursday
+894,Manchester,Cleaning Products,£6.30,4,cash,Friday
+895,Sheffield,Meat,£157.88,17,card,Wednesday
+896,Sheffield,Bakery,£93.73,16,cash,Saturday
+897,Liverpool,Dairy,£168.00,13,card,Thursday
+898,Manchester,Cleaning Products,£184.50,14,cash,Wednesday
+899,Leeds,Frozen,£1.84,9,cash,Friday
+900,Liverpool,Clothing,£142.00,3,card,Friday
+901,London,Fresh,£47.63,1,card,Tuesday
+902,Liverpool,Clothing,£126.13,1,card,Monday
+903,Liverpool,Frozen,£62.45,2,cash,Sunday
+904,Sheffield,Bakery,£10.65,15,cash,Tuesday
+905,Birmingham,Fresh,£94.41,14,card,Monday
+906,Manchester,Clothing,£53.91,3,card,Saturday
+907,Manchester,Meat,£162.88,7,card,Wednesday
+908,Birmingham,Dairy,£177.73,3,card,Friday
+909,Birmingham,Frozen,£174.06,16,card,Tuesday
+910,London,Frozen,£185.31,13,card,Thursday
+911,Preston,Meat,£43.52,16,card,Saturday
+912,Preston,Cleaning Products,£3.11,15,cash,Thursday
+913,Sheffield,Cleaning Products,£148.01,7,cash,Friday
+914,Preston,Frozen,£146.27,8,cash,Wednesday
+915,Liverpool,Frozen,£66.90,7,card,Sunday
+916,Preston,Frozen,£194.25,4,card,Friday
+917,Birmingham,Dairy,£94.02,9,card,Sunday
+918,London,Dairy,£85.02,16,card,Sunday
+919,Preston,Dairy,£95.79,1,cash,Monday
+920,Manchester,Meat,£100.96,2,cash,Sunday
+921,Leeds,Bakery,£43.41,20,card,Tuesday
+922,Leeds,Meat,£74.88,20,cash,Wednesday
+923,Manchester,Frozen,£178.52,14,cash,Monday
+924,Liverpool,Meat,£172.28,8,cash,Monday
+925,Sheffield,Dairy,£50.93,8,card,Thursday
+926,Birmingham,Bakery,£99.13,17,card,Monday
+927,Leeds,Meat,£9.21,15,cash,Monday
+928,London,Dairy,£112.75,16,card,Friday
+929,Liverpool,Fresh,£80.64,8,card,Thursday
+930,London,Clothing,£25.21,7,cash,Sunday
+931,Preston,Cleaning Products,£97.57,3,card,Thursday
+932,Sheffield,Bakery,£57.03,17,cash,Sunday
+933,Belfast,Clothing,£74.00,17,cash,Friday
+934,Sheffield,Dairy,£65.72,15,cash,Friday
+935,Manchester,Fresh,£97.93,8,card,Monday
+936,Leeds,Frozen,£57.57,14,card,Friday
+937,Sheffield,Bakery,£81.64,6,cash,Thursday
+938,Birmingham,Clothing,£39.43,13,cash,Friday
+939,Liverpool,Fresh,£52.53,9,card,Saturday
+940,Birmingham,Frozen,£180.09,15,cash,Wednesday
+941,Birmingham,Clothing,£139.63,3,card,Wednesday
+942,Belfast,Clothing,£171.29,6,cash,Tuesday
+943,London,Dairy,£186.88,11,card,Saturday
+944,Belfast,Bakery,£189.82,6,cash,Thursday
+945,Belfast,Meat,£149.90,1,cash,Saturday
+946,London,Frozen,£59.85,11,card,Thursday
+947,Birmingham,Fresh,£82.27,3,card,Sunday
+948,Preston,Bakery,£104.25,9,cash,Tuesday
+949,Liverpool,Bakery,£174.64,10,card,Saturday
+950,Leeds,Meat,£52.18,3,cash,Thursday
+951,Leeds,Bakery,£159.71,16,cash,Friday
+952,Belfast,Meat,£66.04,20,card,Monday
+953,Manchester,Meat,£187.62,9,cash,Friday
+954,Preston,Dairy,£119.71,20,cash,Wednesday
+955,Sheffield,Fresh,£143.05,9,cash,Monday
+956,Sheffield,Fresh,£146.31,1,cash,Saturday
+957,Belfast,Clothing,£181.74,1,cash,Friday
+958,Leeds,Bakery,£198.07,17,card,Friday
+959,London,Clothing,£133.93,14,card,Thursday
+960,Manchester,Clothing,£116.04,14,card,Friday
+961,Leeds,Meat,£3.55,3,cash,Thursday
+962,Belfast,Dairy,£11.37,13,cash,Saturday
+963,London,Dairy,£152.17,7,card,Wednesday
+964,Birmingham,Frozen,£137.16,4,cash,Tuesday
+965,Preston,Meat,£151.37,4,cash,Sunday
+966,Sheffield,Meat,£117.76,18,cash,Friday
+967,Liverpool,Frozen,£89.48,15,card,Friday
+968,Leeds,Frozen,£100.52,16,cash,Tuesday
+969,Leeds,Dairy,£107.72,15,card,Saturday
+970,Liverpool,Dairy,£78.30,14,cash,Friday
+971,Preston,Clothing,£60.14,12,card,Wednesday
+972,Leeds,Frozen,£44.79,16,card,Tuesday
+973,London,Cleaning Products,£144.61,18,cash,Monday
+974,Sheffield,Frozen,£131.52,3,card,Wednesday
+975,Sheffield,Frozen,£0.96,6,card,Sunday
+976,Sheffield,Dairy,£82.59,3,cash,Friday
+977,Manchester,Meat,£63.89,3,cash,Friday
+978,Belfast,Bakery,£16.89,3,cash,Sunday
+979,London,Clothing,£7.17,5,card,Sunday
+980,Birmingham,Frozen,£181.76,10,cash,Wednesday
+981,Preston,Fresh,£129.58,7,card,Saturday
+982,Manchester,Clothing,£155.36,20,cash,Thursday
+983,Sheffield,Dairy,£86.55,12,cash,Tuesday
+984,Preston,Clothing,£111.95,4,cash,Thursday
+985,Leeds,Cleaning Products,£59.59,18,cash,Saturday
+986,Manchester,Dairy,£27.74,10,cash,Monday
+987,Leeds,Meat,£9.50,4,cash,Wednesday
+988,Belfast,Fresh,£182.72,4,cash,Wednesday
+989,Preston,Clothing,£80.39,16,card,Tuesday
+990,Manchester,Clothing,£4.13,1,card,Saturday
+991,Preston,Dairy,£125.97,4,card,Wednesday
+992,Belfast,Clothing,£54.20,8,cash,Tuesday
+993,Birmingham,Fresh,£1.22,4,card,Saturday
+994,Manchester,Cleaning Products,£172.14,7,card,Friday
+995,Preston,Bakery,£31.78,8,cash,Sunday
+996,Leeds,Frozen,£76.90,14,cash,Tuesday
+997,Preston,Clothing,£157.04,9,cash,Wednesday
+998,London,Bakery,£106.25,13,card,Monday
+999,London,Dairy,£21.06,7,card,Sunday
+1000,Liverpool,Frozen,£172.08,20,card,Wednesday
